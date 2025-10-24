@@ -1,9 +1,7 @@
-package org.college.ap.practice4;
-        import java.util.Scanner;
-    public class Main{
-        public static void main(String[]args){
-//           // 1 вариант задание 1
-//        Scanner scanner = new Scanner(System.in);
+package org.college.ap.practice4;import java.util.Scanner;public class Main {
+    public static void main(String[] args) {
+//           // 1 вариант задание 1//
+//           Scanner scanner = new Scanner(System.in);
 //
 //        System.out.println("Enter value x (Не обязательно с плавающей точкой (through , ))");
 //        double x = scanner.nextDouble();
@@ -27,9 +25,7 @@ package org.college.ap.practice4;
 //                 System.out.println("f(x)= " +f);
 //
 //         }
-
-            //Задание 2 Вариант 2:
-
+//              Задание 2 Вариант 2:
 //            Scanner scanner = new Scanner(System.in);
 //            String str = "";
 //            int count = 0;
@@ -48,29 +44,20 @@ package org.college.ap.practice4;
 //            }
 //            System.out.println("Количество предложений:"+ count);
 //
+//              Задание 3 Вариант 2:
+              Scanner scanner = new Scanner(System.in);
+              System.out.println("Введи число N:");
+              int N = scanner.nextInt();
+              System.out.println("Простые числа от 1 до " + N);
+             outerLoop:
+              for (int i = 2; i <= N; i++) {
 
-            //Задание 3 Вариант 2:
-
-            Scanner scanner = new Scanner(System.in);
-            System.out.println("Введи число N:");
-            int N = scanner.nextInt();
-
-            System.out.println("Простые числа от 1 до " +N);
-            //outerLoop:
-
-            for (int i= 2; i <=N; i++) {
-                int count = 0;
-
-              // innerLoop:
-                for (int j = 1; j <= i; j++) {
-                    if (i % j == 0)
-                        count++;
-                if (count == 2)
-                System.out.print(i + " ");
-
-            }
-         }
-         scanner.close();
+        int count = 0;
+        // innerLoop:
+         for (int j = 1; j <= i; j++) {
+        if (i % j == 0)
+            count++;            }
+            if (count == 2)
+            System.out.print(i + " ");        }
+        scanner.close();    }
         }
-    }
-// незнаю последнее выводит неправильно
